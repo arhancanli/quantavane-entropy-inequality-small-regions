@@ -1,0 +1,339 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\Dd}{\mathcal D}\newcommand{\dd}{\mathrm d}\newcommand{\ar}{\mathrm{area}}\newcommand{\eps}{\epsilon}
+\newcommand{\Sg}{\Sigma}\newcommand{\R}{\mathbb R}\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\MM}{\mathcal M}\newcommand{\PP}{\mathcal P}\newcommand{\CC}{\mathcal C}\newcommand{\K}{\mathsf K}\newcommand{\X}{\mathsf X}
+\newcommand{\ee}{\mathsf e}\newcommand{\nm}[1]{\|#1\|_p}
+\emergencystretch=1.5em
+\title{\vspace{-14mm}The cyclic entropy inequality for small wedges\\at different times in general holographic states}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{\small Preprint, version 1.0, 26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In holographic states that do not change in time the entropies of five regions obey the cyclic inequality of Bao, Nezami, Ooguri, Stoica, Sully and Walter. For regions at different times it is open in four or more bulk dimensions. We prove it, with strict sign, for small wedges in general classical states.
+
+Let the metric of a four-dimensional bulk approach that of AdS$_4$ near a boundary point faster than the first power of the height $z$. In vacuum gravity with a flat boundary metric and no source near the point the power is $z^3$. Cut a disc by five radii at different times, spacelike to each other and not too steep, no two neighbouring wedges above $180^\circ$ together; for five equal wedges slopes up to $0.90$ are allowed. If the disc is shrunk to the point, the inequality holds strictly as soon as the disc is small enough. How small depends on the state and on the radii. This holds for maximin areas without an energy condition and whatever the rest of the globally hyperbolic spacetime is, and for HRT entropies under the null energy condition if the conformal metric is smooth up to the boundary.
+
+The sign comes from the vacuum, where an earlier preprint of ours has the inequality. Here we show that deep surfaces, corners and divergences cannot change it in the limit. The same is true for every combination of areas over star-shaped edges in which edges and corners cancel. The inequality is stable under small changes of the edges and of the metric, if the latter fall off faster than $z$. Nothing is shown for discs of a fixed size in all states. Not peer reviewed.
+\end{abstract}
+
+\section{The result}
+\subsection{States, regions, entropies}
+We put $4G_N=1$ and work at leading order in $G_N$: entropies are areas. For five regions $A_1,\dots,A_5$, indices modulo $5$, let
+\begin{equation}\label{cyc}C_5=\sum_jS(A_jA_{j+1}A_{j+2})-\sum_jS(A_jA_{j+1})-S(A_1A_2A_3A_4A_5).\end{equation}
+The cyclic inequality is $C_5\ge0$. Areas are cut at the height $z=\eps$, and $C_5$ is the limit for $\eps\to0$.
+
+\emph{States.} Let $(\MM,g)$ be a four-dimensional spacetime with a conformal boundary $\partial\MM$, such that $\MM\cup\partial\MM$ is globally hyperbolic. A \emph{slice} is a Cauchy hypersurface of $\MM$ that is acausal together with its trace on $\partial\MM$ and that is locally, up to the boundary, the graph of a function with a Lipschitz constant below one in the conformal metric. We assume that there is a slice through every boundary point; for smooth metrics this is part of the structure theorem of \cite{AFS}. Let $o\in\partial\MM$, let $\X=(t,\vec x)$ and $z$ be coordinates near $o$, with $\X=0$ at $o$ and $z=0$ on the boundary, and put
+\[\eta=-\dd t^2+|\dd\vec x|^2+\dd z^2,\qquad g_0=z^{-2}\eta ,\]
+the metric of the vacuum. Our hypothesis on the state is that near $o$
+\begin{equation}\label{state}g=z^{-2}(\eta+H),\qquad|(z\partial)^\beta H|\le C_Hz^p\quad(|\beta|\le3),\qquad p>1 ,\end{equation}
+for the components of $H$ and all their derivatives. No field equation and no symmetry is assumed, and the state may depend on time. In vacuum gravity $p=3$, if the boundary metric is flat near $o$ and there is no source near $o$: black branes at rest or boosted, gravitational waves, collapse. A scalar field that falls off like $z^\Delta$ changes $g$ at the order $z^{2\Delta}$; so $p>1$ corresponds to $\Delta>\frac12$, the unitarity bound of a three-dimensional theory. Sources far from $o$ do no harm.
+
+\emph{Regions.} An \emph{admissible configuration} $\PP$ consists of the disc $\Dd=\{|\vec x|\le1\}$ with its circle at $t=0$ and of five straight radii $e_1,\dots,e_5$ in cyclic order. The radius $e_j$ carries a smooth time $h_j(r)$, $0\le r\le1$, with $|h_j'|<1$, $h_j(1)=0$ and one common value $h_j(0)$. The radii are spacelike to each other. $A_j$ is the wedge between $e_j$ and $e_{j+1}$, and $Y_j=A_{j+3}A_{j+4}$ is the double wedge between $e_{j+3}$ and $e_j$. No $Y_j$ has more than $180^\circ$. Finally the radii are not too steep: for each $j$ with $Y_j$ of angle $2\alpha<\pi$ there is a number $\psi$ with $\alpha\pm\psi\in(0,\frac\pi2)$ such that the times $h$ on the two radii of $Y_j$ satisfy, with $\gamma=\alpha-\psi$ for one and $\gamma=\alpha+\psi$ for the other,
+\begin{equation}\label{E}|2rh+h'(1-r^2-h^2)|\ <\ \tan\gamma\,\sqrt{1-h'^2}\,(1+r^2-h^2)\qquad(0\le r<1).\end{equation}
+This is condition (E) of \cite{C4}. For \emph{five equal wedges} it holds if $|h_j'|\le0.90$ for all $j$, and also if four of the times are zero and the fifth has any slope below one \cite[Corollary R]{C4}. In both cases the radii have to be spacelike to each other. For $\lambda>0$ let $\PP_\lambda$ be the image of $\PP$ under $\X\mapsto\lambda\X$, a configuration of size $\lambda$ at the point $o$.
+
+\emph{Behaviour at the edge.} The edge $\Gamma$ of a region $X$ is a closed curve, smooth up to corners. The distance of a bulk point $(\X,z)$ from $\Gamma$ is that of $\X$, and $l$ is the distance of the nearest point of $\Gamma$ from the corners. We say that a set has the \emph{usual behaviour at} $\Gamma$ if its points near $\Gamma$ have at the height $z$ a distance of at most $Cz^2/l$ from $\Gamma$ where $l\ge Cz$, and of at most $Cz$ elsewhere.
+
+\emph{Entropies.} $S(X)$ stands for one of two quantities. In both cases slices have $\Gamma$ in their trace, and $X$ also denotes the part of the trace that is bounded by $\Gamma$.
+
+(H) \emph{The HRT entropy.} $\CC(X)$ is the class of the spacelike extremal surfaces $M'$ in $\MM$, of any genus and with any number of components, with compact closure $M'\cup\Gamma$, that together with $X$ bound a region of a slice and have the usual behaviour at $\Gamma$ and a spacelike tangent cone at each corner, both with two derivatives after scaling. $S(X)$ is the least area in $\CC(X)$. That $M_*$ has the least area means that the area of any other surface of the class minus that of $M_*$, both cut at $z=\eps$, has a lower limit $\ge0$, possibly $+\infty$.
+
+(M) \emph{The maximin area.} Let $\Sg$ be a slice such that over a point $P\in\Gamma$, at the height $z\le l(P)/C$, the time of $\Sg$ differs from that of $P$ by at most $Cz^2/l(P)$. A \emph{competitor} on $\Sg$ is a closed region $E\subset\Sg$ that contains the points of $\Sg$ near each interior point of $X$, whose closure meets the trace of $\Sg$ exactly in the closure of $X$, and whose boundary $\partial E$ has locally finite area and the usual behaviour at $\Gamma$. We say that the area of a surface $M_*$ \emph{is the maximin area of $X$} if
+\begin{equation}\label{maximin}\sup_\Sg\,\inf_E\,\liminf_{\eps\to0}\bigl[\ar(\partial E\cap\{z>\eps\})-\ar(M_*\cap\{z>\eps\})\bigr]=0\end{equation}
+and if the supremum is attained. This is Wall's quantity \cite{W} with a condition at the edge. Some condition of this kind is needed (end of Section~\ref{max}).
+
+\emph{Input on causality.} For a surface $M'\in\CC(X)$ and its region $E'$ we use
+
+\smallskip\noindent(I)\quad\emph{No causal curve of $\MM\cup\partial\MM$ joins the closure of $E'$ and a point of the interior of $D(X^c)$,}
+
+\smallskip\noindent where $D(X^c)$ is the domain of dependence, in $\partial\MM$, of the complement of $X$ in the trace. Headrick, Hubeny, Lawrence and Rangamani \cite[Theorem 13]{HHLR} prove this under the null energy condition for spacetimes whose conformal metric is smooth up to $\partial\MM$ and for which light rays of $\partial\MM$ are light rays of the conformal metric, as for asymptotically AdS spacetimes. Their statement is that $D(X^c)$ lies in the domain of dependence of the part of the slice outside $\overline{E'}$. An inextendible causal curve through a point of $D(X^c)$ then meets the slice in this part, and only once; this is (I). We use their theorem and do not prove it again. (They assume a surface that is smooth up to its edge. Corners do no harm: in the proof of their Theorem 11 a boundary point that is reached from a point $P$ of $\Gamma$ is reached from $P$ in the boundary, too, by their Theorem 7, so it does not belong to the set $S$ considered there; the other light rays start in the interior of $M'$.)
+
+\subsection{Theorems}
+\begin{theorem}[small wedges in general states]\label{small} Let $(\MM,g)$ satisfy \eqref{state} near $o$, and let $\PP$ be an admissible configuration. There is a number $\lambda_*>0$, which depends on the state and on $\PP$, such that for $0<\lambda<\lambda_*$
+\begin{equation}\label{main}C_5(\PP_\lambda)=C_5(\PP;\text{vacuum})+O(\lambda^p)\ \ge\ \tfrac12\,C_5(\PP;\text{vacuum})\ >\ 0 .\end{equation}
+Here the areas are
+
+\emph{(a)} the maximin areas \textup{(M)}; no energy condition is assumed, and nothing on the rest of $\MM$ beyond global hyperbolicity;
+
+\emph{(b)} the HRT entropies \textup{(H)}, if $\mathrm{Ric}(k,k)\ge0$ for all light-like $k$ and if \textup{(I)} holds for the surfaces of the classes $\CC(X)$, as it does by \cite{HHLR} if the conformal metric is smooth up to the boundary;
+
+\emph{(c)} if $p\ge2$, without \textup{(I)} and without an energy condition: the least areas among those surfaces of the classes $\CC(X)$ that stay near $o$, namely in the image of $N_{R/2}$ under the scaling, where $N_R$ is defined below and $R$ depends on $\PP$ only.\end{theorem}
+If $H=z^p\tau(\X)+o(z^p)$ with a continuous $\tau$, in the sense of \eqref{state}, the correction in \eqref{main} is
+\begin{equation}\label{corr}\frac{\lambda^p}2\Bigl[\sum_j\int_{M(\Dd\setminus Y_j)}-\sum_j\int_{M(Y_j)}-\int_{M(\Dd)}\Bigr]z^p\,\mathrm{tr}_M\tau(0)\,\dd A+o(\lambda^p),\end{equation}
+where $M(X)$ are the surfaces of the vacuum for $\PP$, $\dd A$ is their area in $g_0$ and $\mathrm{tr}_M$ is the trace over the tangent plane with respect to $\eta$.
+
+For $R>0$ let $N_R=\{|\vec x|^2+z^2<R^2,\ |t|<R\}$, and for a metric $g=g_0+h$ on $N_R$
+\begin{equation}\label{norm}\nm h=\sup_{N_R}z^{-p}\bigl(|h|+|Dh|+|D^2h|+|D^3h|\bigr),\end{equation}
+where $D$ is the covariant derivative of $g_0$ and lengths are taken in the frame $z\partial_t,z\partial_{\vec x},z\partial_z$.
+\begin{theorem}[stability]\label{stab} Let $\PP$ be admissible, $p>1$ and $R\ge R_0(\PP)$. There is $\delta_0>0$ with the following property. Let $\nm h\le\delta_0$, and let the edges be changed, too: smooth curves in the same arrangement, within $\delta_0$ of those of $\PP$ in $C^3$ on each closed arc. The radii may be curved, the centre may move, and the outer circle may be deformed and need not lie at one time. Then $C_5\ge\frac12C_5(\PP;\textup{vacuum})>0$
+
+\emph{(a)} for maximin areas in every $\MM$ that contains $N_R$ with this metric, if for each of the eleven regions $X$ the hypersurface $\Sg_g$ of Theorem~\ref{one} in $N_{R/2}$ is part of a slice of $\MM$;
+
+\emph{(b)} for HRT entropies in the same situation, under the hypotheses of Theorem~\ref{small}(b);
+
+\emph{(c)} if $p\ge2$, for the least areas among the surfaces of $\CC(X)$ in $N_{R/2}$.
+
+\noindent The same, and Theorem~\ref{small}, hold for $m=2k+1\ge5$ wedges of which no $k$ neighbours have more than $180^\circ$ together, if \eqref{E} holds with the groups of $k$ neighbours in the place of the $Y_j$, with the entropies of $k+1$ and of $k$ neighbours in \eqref{cyc}.\end{theorem}
+The two theorems say nothing about the reason for the inequality. They carry the sign from the vacuum to other states, whichever sign it is there. In general:
+\begin{corollary}[every combination in which edges and corners cancel]\label{comb} Let $Q=\sum_ic_iS(X_i)$ with regions $X_i$ in $\R^{1,2}$ whose edges are star-shaped in the sense of Section~\ref{vac}. Suppose that at each point of an edge the coefficients $c_i$ of the regions with this edge add up to zero, and that at each corner the regions can be collected in groups of regions with the same edges near the corner, with coefficients of sum zero. Then, in the situation of Theorem~\ref{small}, $Q$ for the regions of size $\lambda$ is $Q(\textup{vacuum})+O(\lambda^p)$.\end{corollary}
+So a strict inequality of this kind, true or false in the vacuum, passes to small regions in every such state. The number five enters only through the sign of $C_5$ in the vacuum. That some static inequalities for five regions fail for HRT entropies in the vacuum was shown in \cite{C1}.
+
+\subsection{Remarks on the hypotheses}
+\emph{(i) Size.} $\lambda_*$ depends on the state, and we have no value for it. For a black brane at rest it is a multiple of the inverse temperature, with a factor that depends on $\PP$. The theorem does not say that one size serves all states.
+
+\emph{(ii) One conformal frame is enough.} If the areas are cut at $z=\eps f$ with a smooth positive function $f$, then $C_5$ does not change: near an edge the difference is an integral over the edge that is the same for all regions with this edge, and near a corner it depends in the limit on the tangent cone only. So boundary metrics that are conformally flat near $o$ are covered, for instance the cylinder $\R\times S^2$. Boundary metrics that are not conformally flat near $o$ violate \eqref{state} and are not covered.
+
+\emph{(iii) Mixed states.} All regions lie in $\Dd$. The complement of $\Dd$ does not enter, so it makes no difference whether the state is pure.
+
+\emph{(iv) A check of \eqref{corr} for one region.} In a planar black brane $g=z^{-2}(-f\dd t^2+|\dd\vec x|^2+\dd z^2/f)$, $f=1-\mu z^3$, take the disc of radius $\lambda$. On the unit hemisphere $z^3\,\mathrm{tr}_M\tau=\mu z^3(1-z^2)$, so the area changes by $\frac{\lambda^3}2\mu\cdot2\pi\int_0^1z(1-z^2)\dd z=\frac\pi4\mu\lambda^3$. The energy density is $\mu/2\pi$, and the first law for a disc \cite{BCHM}, $\delta S=2\pi\int\frac{\lambda^2-r^2}{2\lambda}\frac\mu{2\pi}\dd^2x$, gives the same number.
+
+\emph{(v) Why it is true, in words.} A small region sees the vacuum, and in the vacuum the inequality is strict. This idea is simple. To make it a proof one has to exclude four things. The surface in the changed metric might not be near that of the vacuum: a linear estimate that is uniform up to edges and corners gives existence. A surface that goes deep into the bulk might have less area, where the metric is arbitrary: an isoperimetric argument excludes this for maximin areas, and focusing of light rays for HRT surfaces. The divergences might not cancel. And the smallness might get lost along the flow that fills the slice.
+
+\subsection{What was known}
+For static states \eqref{cyc} and its analogues were proved in \cite{BNOSSW}, for the areas of Ryu and Takayanagi \cite{RT}. For states that depend on time the entropy is given by the prescription of Hubeny, Rangamani and Takayanagi \cite{HRT}. Wall \cite{W} proved strong subadditivity and monogamy with maximin surfaces; see also \cite{MWW}. Rota and Weinberg \cite{RW} found that this method gives nothing more for inequalities of five or fewer regions. The cyclic inequality does not follow from strong subadditivity and monogamy: the numbers $S(X)=\min(|X|,6-|X|,2)$ for the sets $X$ of the five regions and a purifier obey both and give $C_5=-1$. In three bulk dimensions Czech and Dong \cite{CD} proved all inequalities that have a contraction map for simply connected bulks; \cite{GGHH} extends this and tests such inequalities, and Caginalp \cite{Ca} tested the five-region inequalities numerically in AdS$_3$-Vaidya spacetimes. For the cyclic inequality of five intervals in a rotating AdS$_3$ wormhole there is a proof in Lean by Chen \cite{Ch}, which we have not checked. Mishra and Senthilkumar \cite{MS} treat vacuum wormholes in three bulk dimensions and small perturbations of static configurations. A survey of the question how far such inequalities reach is \cite{GH}.
+
+\emph{The opposite limit} is due to Bao and Mezei \cite{BMe}: for \emph{large} regions at late times in collapsing black branes the leading part of the entropies obeys the static inequalities. Here the regions are small, and the sign is that of the finite part.
+
+\emph{Small regions.} That entropies of small regions differ from those of the vacuum by a power of the size, with the coefficient given by the energy density, is well known \cite{BNTU,BCHM,WKPV}; Kundu and Pedraza \cite{KP} study small regions after a quench. We use the same expansion. In geometry Marx-Kuo \cite{MK} uses the renormalized area of surfaces near a hemisphere to determine the expansion of a metric at infinity. What we add is that it holds for the least area with corners at different times, uniformly enough to carry an inequality.
+
+\emph{The regions.} Equal wedges of a disc, and the cyclic inequality for them, are due to Grimaldi \cite{G} and to Bao and Ferko \cite{BF}. The strict inequality in the vacuum for admissible configurations is Corollary~R of our preprint \cite{C4}. For very small slopes it was in \cite{C2}.
+
+\emph{Tools.} The projection of an extremal surface to a slice along light rays, with area that does not grow, is from Wall \cite{W}. The causal property (I) is from \cite{HHLR}, which builds on Gao and Wald \cite{GW}. The elliptic system \eqref{sys} is from Engelhardt and Fischetti \cite{EF}. That the area is concave in the time is used in \cite{W,HHu,GGHH2}. The linear theory of the Jacobi operator for minimal surfaces in hyperbolic space with a smooth edge at infinity is in Alexakis and Mazzeo \cite{AM}; Lemma~\ref{linear} is a version for corners and for codimension two.
+
+\section{What is taken from the vacuum}\label{vac}
+This section quotes \cite{C4}, version 4.0. The present paper is worth as much as these statements, and nobody outside the project has checked them.
+
+A conformal Killing field $\K$ of $\R^{1,2}$ extends to a Killing field of AdS$_4$. The edge $\Gamma$ of $X$ is \emph{star-shaped} for $\K$ if a conformal map that preserves $t=0$ takes $\K$ to a positive multiple of the dilation field $t\partial_t+\vec x\cdot\partial_{\vec x}$ and $X$ to a bounded region, and if at every point of $\Gamma$ the tangent of $\Gamma$ (each of the two at a corner) and $\K$ span a spacelike plane and $\K$ points out of $X$. The plane is spacelike with a \emph{margin} that is bounded below along $\Gamma$, and star-shapedness is an open condition in $C^1$.
+
+\smallskip\noindent(V1) \cite[Theorem V]{C4} \emph{If $\Gamma$ is star-shaped for $\K$, there is an extremal disc $M$ in AdS$_4$ with this edge, with the usual behaviour. Every orbit of $\K$ in the space $\{(\vec x,z)\}$ meets the projection of $M$ exactly once, and the images of $M$ under the flow $\phi_s$ of $\K$ fill a slice $t=\sigma(\vec x,z)$ with a Lipschitz constant below one. Every other surface of $\CC(X)$ in AdS$_4$ has more area.}
+
+\smallskip\noindent(V2) (Steps 5 and 7 of the proof there.) $M$ is complete and uniformly spacelike, with bounded geometry at unit scale of $g_0$. Scaled by $1/z$ it is near an edge a vertical half-plane up to $O(z/l)$. At each corner it has exactly one tangent cone $N$, which is invariant under dilations and depends on the two tangents only. The normal part $\K^n$ is spacelike, $c/z\le|\K^n|\le C/z$, and $\K^n/|\K^n|$ stays in a compact set of spacelike directions. The same holds on $N$ for the constant field $k=\K(\text{corner})$. All constants are uniform for edges that are bounded in $C^3$ and star-shaped with a common margin.
+
+\smallskip\noindent(V3) \cite[Theorem 1(a)]{C4} \emph{Over two rays that are spacelike to each other there is exactly one extremal cone.}
+
+\smallskip\noindent(V4) \cite[Lemma W and Section 11.6]{C4} Let $k_\pm$ be light-like normal fields of a spacelike extremal surface with $\ip{k_+}{k_-}=1$ and second fundamental form $\mathsf a\,k_++\mathsf b\,k_-$. A normal field $uk_++vk_-$ is a Jacobi field if and only if
+\begin{equation}\label{sys}-\Delta u+(2-\mathsf a\cdot\mathsf b)\,u=|\mathsf a|^2v,\qquad-\Delta v+(2-\mathsf a\cdot\mathsf b)\,v=|\mathsf b|^2u .\end{equation}
+We call it \emph{positive} if $u,v>0$; so a positive field is spacelike. \emph{Comparison:} on a compact domain with a positive Jacobi field, a Jacobi field that is $\ge0$ on the edge is $\ge0$. Normal parts of Killing fields are Jacobi fields, and signs are chosen such that $\K^n$ is positive on $M$.
+
+\smallskip\noindent(V5) \cite[Theorem Q, Corollary R]{C4} \emph{For an admissible configuration the edges of $\Dd$ and of all $Y_j$ and $\Dd\setminus Y_j$ are star-shaped, and $C_5(\PP;\textup{vacuum})$ exists and is positive.}
+
+\smallskip Note that $\Dd\setminus Y_j=A_jA_{j+1}A_{j+2}$, so that \eqref{cyc} is $\sum_jS(\Dd\setminus Y_j)-\sum_jS(Y_j)-S(\Dd)$. Linear functions of the embedding space, such as $1/z$, $\X/z$ and $(|\X|^2+z^2)/z$, satisfy $\Delta F=2F$ on every extremal surface of AdS$_4$.
+
+\section{One region}
+\begin{theorem}\label{one} Let $\Gamma$ be star-shaped for $\K$, $X$ and $M$ as in \textup{(V1)}, and $p>1$. There is $R_0$, and for every $R\ge R_0$ there are $\delta_0,C>0$, such that for $\delta:=\nm h\le\delta_0$ on $N_R$ the following holds.
+
+\emph{(a)} There is a disc $M_g\subset N_{R/2}$ with the edge $\Gamma$, extremal for $g=g_0+h$, with the usual behaviour and the tangent cones of $M$. It lies on a hypersurface $\Sg_g=\{t=\sigma_g(\vec x,z)\}$ in $N_{R/2}$ that is uniformly spacelike and is filled by extremal discs of $g$.
+
+\emph{(b)} $\ar_g(M_g)-\ar_{g_0}(M)=\frac12\int_M\mathrm{tr}_Mh\,\dd A+O(\delta^2)$, where the integral converges absolutely.
+
+\emph{(c)} Let $N_R$ with this metric be part of $\MM$, and let $\Sg_g$ be part of a slice of $\MM$. Then the area of $M_g$ is the maximin area \textup{(M)} of $X$ in $\MM$, whatever $\MM$ is outside $N_R$.
+
+\emph{(d)} If in \textup{(c)} also $\mathrm{Ric}(k,k)\ge0$ for all light-like $k$, and \textup{(I)} holds for the surfaces of $\CC(X)$, then $M_g$ has the least area in $\CC(X)$. So the HRT entropy is the area of $M_g$ and equals the maximin area.
+
+\emph{(e)} If $p\ge2$, every other surface of $\CC(X)$ in $N_{R/2}$, of any genus, has more area than $M_g$. No energy condition is needed.
+
+\noindent The constants are uniform for edges that are bounded in $C^3$ and star-shaped with a common margin.\end{theorem}
+The proof takes Sections~\ref{lin} to \ref{near}. From here on $l$ is the distance of the point $(\X,z)$ itself from the corners, cut at $1$, and $\zeta=\min(1,z/l)$; where $z$ is small against $l$, this is the old $l$ up to a bounded factor. $C$ and $c$ are positive constants that depend on $\Gamma$ only, unless $R$ is named.
+
+\subsection{A linear estimate}\label{lin}
+Let $L$ be the Jacobi operator of $M$; on the two components it is given by \eqref{sys}, with signs such that $L=-\Delta+2$ on a totally geodesic surface.
+\begin{lemma}\label{linear} Let $|s|<1$, $-1<q<2$ and $w=l^s\zeta^q$. For every normal field $f$ with $|f|\le w$ there is exactly one $\psi$ with $L\psi=f$ and $|\psi|\le Cw$. The H\"older norms on unit balls obey $\|\psi\|_{C^{2,\gamma}}\le C\|f\|_{C^{0,\gamma}}$, both divided by $w$.\end{lemma}
+\begin{proof} Let $M_k=M\cap\{z>1/k\}$. By comparison with $\K^n$ the equation $L\psi=0$ on $M_k$ with $\psi=0$ on the edge has only the solution zero, so there is a solution $\psi_k$ of $L\psi_k=f$ that vanishes on the edge. We claim $|\psi_k|\le Cw$ with $C$ independent of $k$ and $f$. If not, there are after a normalization $u_k$ with $|u_k|\le w$, $|Lu_k|/w\to0$ and $|u_k|=w$ at some point $p_k$; by estimates at the boundary $p_k$ stays away from the edge of $M_k$ in $g_0$. We pass to a limit $u\ne0$ with $Lu=0$. If $k$ is bounded, $u$ vanishes on the edge of a compact disc, so $u=0$. Otherwise there are three cases.
+
+(i) \emph{$p_k$ converges in $M$.} Then $|u|\le w$ on $M$, and $zw\to0$ at the edges and corners. So for every $\eps'>0$ the field $\eps'\K^n\pm u$ is positive outside a compact set, hence everywhere, and $u=0$.
+
+(ii) \emph{$z/l\to0$ at $p_k$.} After scaling, $M$ becomes a vertical half-plane with coordinates $(y,z)$, $L=-\Delta+2$, $|u|\le z^q$, on the half-plane or on $\{z>c\}$ with $u=0$ on the edge. The function $1/z+z^2+(1+y^2+z^2)/z$ is a positive solution of $\Delta G=2G$, and $z^q/G\to0$ for $z\to0$ and at infinity. So $u=0$.
+
+(iii) \emph{$p_k$ tends to a corner with $z/l$ bounded below.} After scaling, $M$ becomes the cone $N$, or the part $\{z>c\}$ of it with $u=0$ on the edge, and $|u|\le\rho^s\zeta^q$ with the distance $\rho$ from the corner. By (V2) $k^n$ is a positive Jacobi field on $N$ of the size $1/(\rho\zeta)$. Let $\mathsf Z=\X+z\partial_z$ be the position vector. The Killing field $\ip{\mathsf Z}{\mathsf Z}k-2\ip k{\mathsf Z}\mathsf Z$, products in $\eta$, has on $N$ the normal part $\ip{\mathsf Z}{\mathsf Z}k^n$, because $\mathsf Z$ is tangent to $N$; and $\ip{\mathsf Z}{\mathsf Z}\ge c\rho^2$ there. The sum $G$ of both fields is positive and at least $c(\rho+1/\rho)/\zeta$. Since $|s|<1$ and $q>-1$, it dominates $\rho^s\zeta^q$ for $\rho\to0$, for $\rho\to\infty$ and for $\zeta\to0$. So $u=0$.
+
+All cases contradict $u\ne0$. For $k\to\infty$ we obtain $\psi$. Uniqueness is case (i), and the H\"older bound is the interior estimate on unit balls. For edges that vary in a set as in (V2) the same argument is uniform.\end{proof}
+
+\subsection{The disc and the slice}\label{disc}
+\emph{Cutting off.} We multiply $h$ by a cutoff function that is one on $N_{R/2}$ and zero outside $N_R$. The norm grows by a factor $C(R)$, and nothing changes in $N_{R/2}$. Now $g$ is defined on all of AdS$_4$.
+
+\emph{Along the flow the change stays small.} Let $P$ be a point near $M$, and let $\phi_s(P)\in N_R$. Then
+\begin{equation}\label{flow}z(\phi_sP)\le C(R)\,z(P)\qquad\text{for all real }s.\end{equation}
+Indeed, in coordinates $(\X',z')$ in which $\K$ is the dilation, $M$ lies between two spheres around the fixed point, $\phi_s$ multiplies $z'$ by a number $\mu$, and $z=\Omega z'$. Either $\Omega$ is constant, and then $\mu\le C(R)$ if $\phi_s(P)\in N_R$. Or $\Omega=c'/(\ip{\X'-Q}{\X'-Q}+z'^2)$, where $Q$ is the point that is sent to infinity. By the inverse map $\Omega$ is, up to a constant, $\ip{\X-Q'}{\X-Q'}+z^2$ with the second fixed point $Q'$, so $\Omega\le C(R)$ on $N_R$. The points $\phi_s(P)$ stay near the slice of (V1), so they are spacelike to the fixed point $\X'=0$ with a margin, and $\Omega\le C/\mu^2$ for large $\mu$. Together $\Omega\le C(R)/(1+\mu^2)$, while $\Omega\ge c$ near $M$. So $z(\phi_sP)/z(P)\le C(R)\mu/(1+\mu^2)$. As $\phi_s$ is an isometry of $g_0$, the metrics $\phi_s^*g=g_0+h_s$ satisfy, with a constant that now depends on $R$,
+\[|D^jh_s|\le C\delta z^p\quad\text{near }M,\qquad j\le3,\quad\text{for all }s .\]
+
+\emph{Existence.} Let $1<q\le\min(p,\frac32)$ and $w=l^{1/2}\zeta^q$; then $z^p\le Cw$. For a small normal field $\psi$ on $M$ the mean curvature in $g_0+h_s$ of the graph of $\psi$ is, up to sign, $L\psi+Q_s(\psi)$, where $Q_s(0)$ is at most $C\delta w$ and $Q_s$ has the Lipschitz constant $C(\delta+|\psi|)$, in the norms of Lemma~\ref{linear}. So there is exactly one small solution $\psi_s$, and $|\psi_s|\le C\delta w$ with two derivatives. Let $M^s$ be its graph and $M_g=M^0$. In the coordinates the displacement is
+\[z|\psi_s|\le C\delta\,\frac{z^2}l\,l^{1/2}\zeta^{q-1}.\]
+For this $q\ge1$ is enough; $p>1$ is needed for the area below. Hence $M_g$ has the usual behaviour, and the tangent cones of $M$, since $\psi\to0$ at the corners.
+
+\emph{Leaves.} $L_s=\phi_s(M^s)$ is extremal for $g$. The derivative of $h_s$ in $s$ is the Lie derivative along $\K$, at most $C\delta z^{p-1}$ with two derivatives. Differentiate the equation for $\psi_s$ and use Lemma~\ref{linear} with the weight $w/z\sim l^{-1/2}\zeta^{q-1}$: this gives $|\partial_s\psi_s|\le C\delta w/z\le C\delta/z$. This is small against $|\K^n|\ge c/z$. In the coordinates $(\X',z')$ the leaves are radial graphs, $\ln|(\vec x',z')|=s+u_s$ and $t'/|(\vec x',z')|=v_s$ over the directions, with $|\partial_su_s|\le C\delta$. So they are disjoint, meet each orbit of $\K$ in $\{(\vec x,z)\}$ once, and fill a hypersurface. Its tangent spaces are within $C\delta$ of those of the slice in (V1), measured in $g_0$. So it is uniformly spacelike. This is (a), with $\Sg_g$ the part in $N_{R/2}$; in $N_{R/2}$ the leaves are extremal for the given metric.
+
+\emph{The area.} The first variation of the area of $M$ in $g_0$ along $\psi$ is a term at $z=\eps$ of the size $\int\frac{\dd l}\eps\,\frac\eps l\,|\psi|\le C\eps^{1/2}$. The other terms are $\frac12\mathrm{tr}_Mh$ and terms that are at most $C(|h|^2+|\psi|^2+|D\psi|^2)\le C\delta^2w^2$. Near an edge $\dd A$ is comparable with $\dd l\,\dd z/z^2$. So $\int z^p\dd A<\infty$ because $p>1$, and $\int w^2\dd A<\infty$ because $2q>1$. This is (b).
+
+\emph{The flux form.} The leaves are minimal surfaces in $\Sg_g$. So their unit normal $v$ in $\Sg_g$ has divergence zero, and its flux is a closed $2$-form $\omega$ on $\Sg_g$, with $|\omega|\le1$ on unit area elements and equality on the leaves only.
+
+\section{Maximin areas in any spacetime}\label{max}
+Here we prove Theorem~\ref{one}(c). $E_g$ is the region of $\Sg_g$ between $M_g$ and $X$. The \emph{flux at the cut} of a competitor $E$ on a slice that contains $\Sg_g$ is
+\[F(\eps)=\text{the flux of }v\text{ through the difference of }E\cap\{z=\eps\}\text{ and }E_g\cap\{z=\eps\}\text{ near }\Gamma ,\]
+taken with signs such that Stokes gives \eqref{alpha0} below. Over a compact set away from $\Gamma$ both sets contain the same points for small $\eps$, by the definition of a competitor.
+\begin{lemma}\label{cut} If $\int_{\partial E}(\dd A-\omega)$ near $\Gamma$ is finite, then $F(\eps)\to0$ for $\eps\to0$. In any case $F$ is bounded.\end{lemma}
+\begin{proof} The leaves are vertical up to $O(z/l)$ near an edge. So for the part with $l>\Lambda\eps$ the flux is at most $\int\eps^{-2}\cdot C\frac{\eps^2}l\cdot\frac\eps l\,\dd l\le C/\Lambda$, and the rest is bounded, since the strip has the width $C\eps$ there. Let the integral be finite, and scale by $1/\eps$ at a corner. The scaled regions have bounded perimeter on compact sets in $z>0$. In a limit $E_\infty$ of a subsequence the boundary has the normal $v$ almost everywhere, so $E_\infty$ is a union of leaves of the limit slice, which are the translates of $N$ along $k$; and since the distance of the boundary from the two rays is at most $Cz$, $\partial E_\infty=N$. The perimeters converge, too, because the integral over the scaled parts tends to zero. So the traces on the plane $z=\eps$ converge, as $N$ has no area in this plane, and the flux through the part $l\le\Lambda\eps$ tends to zero.\end{proof}
+
+\subsection{No slice has more: the upper bound}
+Let $\Sg$ be a slice as in (M). Since $\Gamma$ lies in its trace, each vertical line $\{(t,\vec x,z):|t|<R\}$ over a point of the projection of $M_g$ goes from the past of $\Gamma$ to its future if $R$ is large, so it meets $\Sg$, exactly once. So $\Sg$ is a graph there. Write $M_g=(t',x')$ with $x'=(\vec x,z)$, let $\theta$ be the time of $\Sg$ over $x'$ minus $t'$, and $\Upsilon_\tau=(t'+\tau\theta,x')$. The surface $\Upsilon_1$ bounds a competitor on $\Sg$, and its area is at most $J(1)$ with
+\[J(\tau)=\frac12\int_{M_g\cap\{z>\eps\}}\mathrm{tr}\,\Upsilon_\tau^*g ,\qquad J(0)=\ar_g(M_g\cap\{z>\eps\}),\]
+with the trace in the induced metric of $M_g$. Since $z$ does not depend on $\tau$,
+\begin{equation}\label{J2}J''=\int z^{-2}\Bigl[(-1+H_{tt})|\dd\theta|^2+2\theta\,\partial_tH(\dd\Upsilon_\tau,\dd\theta\,\partial_t)+\tfrac12\theta^2\,\partial_t^2H(\dd\Upsilon_\tau,\dd\Upsilon_\tau)\Bigr].\end{equation}
+Put $u=\theta/z$. It is bounded, and $|u|\le Cz/l$ where $z\le l/C$. By \eqref{norm} $|\partial_tH|\le C\delta z^{p-1}$ and $|\partial_t^2H|\le C\delta z^{p-2}$, and the tangent planes of $M_g$ are uniformly spacelike. So
+\[J''\le\int\Bigl[-\frac{|\dd\theta|^2}{2z^2}+C\delta z^pu^2\Bigr],\qquad|J'(0)|\le C\oint_{z=\eps}|u|\,\frac{\dd l}{\max(l,\eps)}+o(1).\]
+The second bound holds because $M_g$ is extremal and its times have the derivative $O(z/l)$ in the vertical direction. With $I(\eps)=\int_{z>\eps}|\dd\theta|^2/z^2$ we obtain
+\begin{equation}\label{upper}J(1)-J(0)\le C\oint_{z=\eps}|u|\,\frac{\dd l}{\max(l,\eps)}+C\delta\int z^pu^2\,\dd A-\tfrac14I(\eps)+o(1).\end{equation}
+The first two terms are bounded. So if $I(0)=\infty$, the left side tends to $-\infty$. Let $I(0)<\infty$. Then the integral of $|\dd\theta|^2/z^2$ over the parts at the distance $\rho$ to $2\rho$ from a corner tends to zero for $\rho\to0$. As $\theta/\rho$ has bounded slope there and vanishes at the edges, $u\to0$ uniformly on $\{z=\eps,\ l\le\Lambda\eps\}$. The part $l>\Lambda\eps$ contributes at most $C/\Lambda$ to the first term. So the first term tends to zero, and in the same way $\oint u^2\,\dd l/\eps\to0$. From $\theta=zu$ and $\Delta(1/z)=(2+O(\delta))/z$ on $M_g$
+\[\int_{z>\eps}\frac{|\dd\theta|^2}{z^2}\,\dd A=\int|\dd u|^2+\int u^2z\,\Delta\frac1z-\oint u^2\,\frac{\dd l}\eps\,(1+o(1)),\]
+so $\int u^2\dd A\le I(0)$, and the upper limit of \eqref{upper} is at most $-(\frac14-C\delta)I(0)\le0$. Hence on every slice the infimum in \eqref{maximin}, with $M_*=M_g$, is at most zero.
+
+\subsection{The slice that contains $\Sg_g$: the lower bound}
+Let $\Sg$ be a slice that contains $\Sg_g$. We show that for every competitor $E$ on $\Sg$
+\begin{equation}\label{lower}\liminf_{\eps\to0}\bigl[\ar(\partial E\cap N_{R/2}\cap\{z>\eps\})-\ar(M_g\cap\{z>\eps\})\bigr]\ge0 .\end{equation}
+What $\partial E$ does outside $N_{R/2}$ only adds area. With $E=E_g$ this gives (c). Write $R$ for $R/2$. Let $S_\rho$ be the part of $\Sg_g$ over the half-sphere $|\vec x|^2+z^2=\rho^2$, $B_\rho$ the part over the half-ball, and $C_0$ a constant with $M_g\cup\Gamma\subset B_{C_0/4}$. Near the boundary and outside $B_{C_0/2}$ there are no points of $E$, because the closure of $E$ meets the trace only in the closure of $X$. Let $T(\rho)$ be the area of $\partial E$ in $B_R\setminus B_\rho$, which is finite for $\rho\ge C_0/2$ and $R$ slightly smaller if necessary.
+
+\emph{Closing.} By Stokes for $\omega$ on $E\cap B_\rho$ and on $E_g$
+\begin{equation}\label{alpha0}\int_{\partial E\cap B_\rho\cap\{z>\eps\}}\omega+\int_{E\cap S_\rho}\omega+F(\eps)=\ar(M_g\cap\{z>\eps\})\end{equation}
+with the sign of $F$ chosen accordingly. If $\int_{\partial E}(\dd A-\omega)$ is infinite near $\Gamma$, the left side of \eqref{lower} is $+\infty$, by Lemma~\ref{cut}. Otherwise $F\to0$. So if \eqref{lower} fails for a competitor $E_0$, then
+\begin{equation}\label{alpha}T(\rho)<\ar(E_0\cap S_\rho)\qquad\text{for almost all }\rho\in[C_0/2,R).\end{equation}
+Among the competitors that agree with $E_0$ in $B_{C_0/2}$ the number $T(C_0/2)$ has an infimum. Let $E$ be one of them for which $T(C_0/2)$ is within $1$ of the infimum and not larger than for $E_0$. Then \eqref{lower} fails for $E$, too, \eqref{alpha} holds for $E$, and if a set outside $B_{C_0/2}$ is removed from $E$, the area does not fall by more than $1$.
+
+\emph{A bound that does not depend on $E$ and $R$.} Let $C_0/2<\rho'<\rho''<R$. Remove from $E$ the shell $B_{\rho''}\setminus B_{\rho'}$. For almost all $\rho',\rho''$
+\[\ar(\partial E\cap(B_{\rho''}\setminus B_{\rho'}))\le\ar(E\cap S_{\rho'})+\ar(E\cap S_{\rho''})+1 .\]
+The average of $\ar(E\cap S_\rho)$ over an interval of the length $s\le1$ is at most $\frac Cs\int\frac{\dd^2x\,\dd z}{z^2}$ over the points of $E$ in this shell. Let $c'\le1$. The points with $z>c'$ contribute at most $C/c'$. Over a point $\vec x$ the points of $E$ with $z<c'$ begin at a point of $\partial E$ with a height $z_1>0$, and they contribute at most $1/z_1\le c'/z_1^2$. Now $\dd^2x/z_1^2$ is at most $C$ times the area element of $\partial E$ at this point, which lies in a shell that is larger by $Cc'^2$. With $c'=\min(cs^{1/2},a^{-1/2})$ we find for shells $\mathcal S\subset\mathcal S'$, $\mathcal S'$ larger by $Cs$ on both sides,
+\[\max(1,\ar(\partial E\cap\mathcal S))\le Cs^{-3/2}\,a^{1/2},\qquad a=\max(1,\ar(\partial E\cap\mathcal S')).\]
+Iterate with $s=c2^{-j}$, $j=0,1,\dots$, between the shell $C_0<\rho<2C_0$ and the shell $0.6\,C_0<\rho<3C_0$. The areas are finite for the given $E$, so after $j$ steps the exponent $2^{-j}$ removes them, and the product of the constants converges. So $\ar(\partial E\cap(B_{2C_0}\setminus B_{C_0}))\le C$. By the same average some $\rho\in(C_0,2C_0)$ has $\ar(E\cap S_\rho)\le C$, and \eqref{alpha} gives
+\begin{equation}\label{beta}T(2C_0)\le C_1 ,\end{equation}
+where $C_1$ depends neither on $E$ nor on $R$.
+
+\emph{Growth.} With its induced metric $S_\rho$ is a hyperbolic plane up to a bounded distortion, and $E\cap S_\rho$ stays away from its boundary circle. In the hyperbolic plane $\mathrm{len}^2\ge4\pi\,\mathrm{ar}+\mathrm{ar}^2$. So $\ar(E\cap S_\rho)\le C\min(\mathrm{len},\mathrm{len}^2)$ with the length $\mathrm{len}$ of $\partial E\cap S_\rho$. The gradient of $\ln\rho$ has a length of at most $Cz/\rho\le C$, so by the coarea formula and \eqref{alpha}
+\[-\frac{\dd T}{\dd\ln\rho}\ge c\,\mathrm{len}\ge c\,T^{1/2}\qquad\text{for almost all }\rho .\]
+If $T(\rho)=0$ for some $\rho<R$, then $E$ is empty in $B_R\setminus B_\rho$, against \eqref{alpha}. So $T>0$, and $T(2C_0)^{1/2}\ge\frac c2\ln\frac R{2C_0}$. For $R\ge R_0:=2C_0\exp(2C_1^{1/2}/c)$, with a slightly larger constant, this contradicts \eqref{beta}. The constants depend only on the uniform geometry of $\Sg_g$; so $R_0$ can be fixed before $\delta_0(R)$. This proves \eqref{lower} and (c).\qed
+
+\begin{remark}[a condition at the edge is needed in (M)] Take a flat slice of the vacuum and a piece of $\Gamma$ with curvature $\kappa\ne0$. Let the boundary of a region leave the static surface by an amount $D$ that grows slowly from $0$ to $D_k=c'z_{k-1}^2$ while $z$ falls from $z_{k-1}$ to $z_k$, and jump back just below $z_k$, to the side on which curves parallel to $\Gamma$ are shorter. At the cut $z=z_k$ the area per length changes by about $-|\kappa|D_k/z_k+D_k^2/(2z_{k-1}^2z_k)$, which is negative for small $c'$; the earlier jumps have the area $D_j/z_j^2$, which is negligible if the $z_k$ fall fast enough. So without a condition the lower limit in \eqref{maximin} has the infimum $-\infty$ already in the vacuum.\end{remark}
+
+\section{HRT surfaces anywhere in the spacetime}\label{hrt}
+Here we prove Theorem~\ref{one}(d). $M_g$ belongs to $\CC(X)$, by (a) and because $\Sg_g$ is part of a slice. Let $M'\in\CC(X)$, let $E'$ be its closed region on the slice $\Sg'$, and $X'$ the part of the trace of $\Sg'$ that is bounded by $\Gamma$. Let $\Sg$ be the slice that contains $\Sg_g$. The traces of $\Sg$ and $\Sg'$ may be different, but both contain $\Gamma$. So $X$ and $X'$ have the same domain of dependence $D(X)$ in $\partial\MM$, and the trace of $\Sg$ is contained in $D(X)\cup D(X^c)$. Let $J^\pm$ and $I^\pm$ denote the causal and the chronological future and past in $\MM\cup\partial\MM$, and
+\[\widetilde E=\Sg\cap\bigl(J^+(\overline{E'})\cup J^-(\overline{E'})\bigr).\]
+
+\emph{1. $\widetilde E$ ends in $X$.} $J^\pm(\overline{E'})$ is closed, since $\overline{E'}$ is a closed part of a Cauchy hypersurface and $J^-(q)\cap\overline{\Sg'}$ is compact. By (I) no point of the interior of $D(X^c)$ belongs to it. So the closure of $\widetilde E$ meets the trace of $\Sg$ only in the closure of $X$. If $b$ is an interior point of $X$, then the flow of a timelike field that is tangent to $\partial\MM$ takes the points near $b$ to points of $\Sg'$ near an interior point of $X'$, that is, to $\overline{E'}$. So $\widetilde E$ contains a neighbourhood of $b$ in $\Sg$.
+
+\emph{2. The boundary of $\widetilde E$.} Let $q\in\Sg$ be a boundary point of $\widetilde E$ that is not on $M'$, say $q\in J^+(\overline{E'})$. Then $q\notin I^+(\overline{E'})$, because this set is open. So a causal curve from $\overline{E'}$ to $q$ is a light ray as long as it stays in $\MM$. Suppose that it meets $\partial\MM$ at $b$. There are four possibilities \cite[Theorem 12]{HHLR}. (i) $b$ is in the interior of $D(X^c)$. This is excluded by (I). (ii) $b\in J^+(\Gamma)$. Then $q\in J^+(\Gamma)$, but $\Gamma$ is in the trace of $\Sg$, and $\Sg$ is acausal with its trace. (iii) $b\in J^-(\Gamma)\setminus\Gamma$. Then a point of $\Gamma$ is in the future of $\overline{E'}$, against the same property of $\Sg'$. (iv) $b$ is in the interior of $D(X)$. Since $\Sg'$ is acausal with its trace, $b$ is not in the past of $X'$; so $b$, and with it $q$, is in $J^+(x')$ for an interior point $x'$ of $X'$. A slice has a Lipschitz constant below one, so one can move the starting point from $x'$ into $E'$, in the direction in which the curve leaves, and obtain a point with $q$ in its chronological future; so $q\in I^+(\overline{E'})$, a contradiction. Hence the curve is a light ray in $\MM$. For the same reason it does not start inside $E'$; and $q$ itself is not inside $E'$, because the flow of step 1 joins the points of $\Sg$ near such a point to $E'$. So it starts at a point $m\in M'$, orthogonally to $M'$ and away from $E'$, and there is no focal point of $M'$ on it before $q$.
+
+\emph{3. Areas.} In $N_{R/2}$, where alone we need it, $\Sg=\Sg_g$ is smooth, and $m\mapsto q$ is a smooth map where it is defined. The expansion of the light rays that leave $M'$ orthogonally is zero at $M'$, since $M'$ is extremal, and by Raychaudhuri's equation and $\mathrm{Ric}(k,k)\ge0$ it is $\le0$ up to the next focal point. So the map does not increase areas. A point $m$ serves only one $q$: if it served two, or if it lay on $\Sg$ itself and served another point, two points of $\Sg$ would be joined by a causal curve through $m$. So the area of a part of $\partial\widetilde E$ is at most the area of the set of its points $m$.
+
+\emph{4. The cut.} Points of $\partial\widetilde E$ near $\Gamma$ come from points $m$ near $\Gamma$, by compactness and because $\Sg'$ is acausal with its trace. Where $l\ge Cz$, both $M'$ and $\Sg$ have at the height $z$ the distance $O(z^2/l)$ from $\Gamma$, so the light rays between them have this length in the coordinates. The normals of $M'$ have vertical components $O(z/l)$, and the light rays bend by $O(z^{p-1})$ per length. So heights change by $O(z^3/l^2)$, and the points that cross $z=\eps$ with $l>\Lambda\eps$ have an area of at most $C\int\eps\,\dd l/l^2=C/\Lambda$. At a corner $M'$ has a tangent cone which is extremal for $g_0$, since $g$ tends to $g_0$ under scaling. By (V3) it is $N$, and the slice contains $N$ in the limit, too, because $M_g\subset\Sg_g$. So for $l\le\Lambda\eps$ the rays have the length $o(\eps)$, and the area that crosses the cut tends to zero. Hence
+\[\ar(\partial\widetilde E\cap N_{R/2}\cap\{z>\eps\})\le\ar(M'\cap\{z>\eps\})+o(1),\]
+and $\partial\widetilde E$ has the usual behaviour at $\Gamma$. So $\widetilde E$ is a competitor on $\Sg$, and \eqref{lower} gives $\liminf[\ar(M')-\ar(M_g)]\ge0$.\qed
+
+We do not show that a surface of $\CC(X)$ with the same area is equal to $M_g$. The null energy condition is used in step 3 and in (I), and nowhere else in this paper.
+
+\section{Surfaces near the region, without an energy condition}\label{near}
+Here we prove Theorem~\ref{one}(e). Let $p\ge2$, and let $M'=(t',x')\subset N_{R/2}$ be a surface of $\CC(X)$. All norms, traces and integrals on $M'$ are those of its induced metric. Let $\theta=\sigma_g\circ x'-t'$, let $\mathsf y=(\sigma_g\circ x',x')$ be the surface on $\Sg_g$ over the same points, and $\ee=\frac12\mathrm{tr}\,\mathsf y^*g$. Then $\theta$ is bounded, and since $\Sg_g$ is uniformly spacelike, $\ee$ is comparable with $|\dd x'|^2/z^2$. No bound on the slope of $M'$ is available, and none is used. Let $\mathcal A$ be the part of $M'$ with $z>\eps$ and with a distance larger than $r_1$ from the corners.
+
+\emph{1. Concavity.} Let $J(\tau)$ be half the trace of $g$ on $(t'+\tau\theta,x')$, integrated over $\mathcal A$. Then $J(0)=\ar(\mathcal A)$ and $J(1)=\int\ee$. In \eqref{J2} one has $|\dd\Upsilon_\tau|\le C|\dd x'|$, since $M'$ is spacelike, and $|\partial_t^2H|\le C\delta$, since $p\ge2$. So $J''\le\int[-\frac12|\dd\theta|^2/z^2+C\delta\theta^2\ee]$, and
+\begin{equation}\label{conc}\ar(\mathcal A)\ge\int_{\mathcal A}\ee+\frac14\int_{\mathcal A}\frac{|\dd\theta|^2}{z^2}-C\delta\int_{\mathcal A}\theta^2\ee-J'(0),\end{equation}
+where $J'(0)$ is a boundary term.
+
+\emph{2. Projection.} Let $\Pi:\Sg_g\to M_g$ be the projection along the orbits of $\K$ in $\{(\vec x,z)\}$, lifted to $\Sg_g$, and $\beta=\Pi^*\dd A$. On the leaves $\beta=\kappa\omega$ with $c\le\kappa\le C$, and $\beta$ vanishes on the direction of the orbits, which makes with the leaves an angle that is bounded below. For the pull-backs to $M'$, written as multiples of its area element, one has $\omega\le\ee$, and the part of the area vector that is tangent to the leaves has the square at most $\ee^2-\omega^2\le2\ee(\ee-\omega)$. So $|\beta-\kappa\omega|\le C(\ee(\ee-\omega))^{1/2}$, and this gives
+\begin{equation}\label{proj}\ee\le C\beta+C(\ee-\omega)\end{equation}
+at every point. (If $\beta<0$, then $\ee\le C(\ee-\omega)$, and $|\beta|\le C\ee$ is absorbed.)
+
+\emph{3. A Hardy inequality.} The area form of $M_g$ is $\dd\chi$ with a bounded $1$-form $\chi$. Near an edge it is $\dd(\dd l/z)$ up to sign and up to a factor near one, near a corner it is the differential of $F\,\dd\ln\rho$, where $F$ is the integral of $\rho/z$ along the section of the cone, and a compact rest can be moved to an edge. So with \eqref{proj}
+\[\int\theta^2\ee\le C\int\theta^2\,\dd\Pi^*\chi+C\int\theta^2(\ee-\omega)\le C\int|\theta||\dd\theta|\frac{|\dd x'|}z+C\int(\ee-\omega)+b\]
+with a boundary term $b$. The first integral on the right is at most a small multiple of $\int\theta^2\ee$ plus $C\int|\dd\theta|^2/z^2$, because $z\le R$. Hence $\int\theta^2\ee\le C\int(\ee-\omega)+C\int|\dd\theta|^2/z^2+b$.
+
+\emph{4. End.} Insert this in \eqref{conc}, and use that $\omega$ is closed:
+\[\ar(M'\cap\mathcal A)-\ar(M_g\cap\mathcal A)\ge(1-C\delta)\int(\ee-\omega)+\bigl(\tfrac14-C\delta\bigr)\int\frac{|\dd\theta|^2}{z^2}+b' .\]
+At $z=\eps$ one has $|\theta|\le C\eps^2/l$, so the boundary terms there are $O(\eps/r_1)$. At the corners $M'$ and $M_g$ have the same cone, by (V3). So the boundary terms at the distance $r_1$ tend to zero for $r_1\to0$, also if $r_1$ is of the order of $\eps$, as in \cite[Section 11.6, step 8 of the proof of Theorem V]{C4}; the terms with $\theta^2\chi$ are $O(r_1^2)$. The right side is positive in the limit unless $\theta=0$ and $M'$ is tangent to the leaves, that is, unless $M'=M_g$.\qed
+
+For $1<p<2$ step 1 fails, because $\theta^2z^{p-2}$ is not bounded: $M'$ may be low far from its edge.
+
+\section{Proofs of Theorems \ref{small} and \ref{stab} and of Corollary \ref{comb}}
+\emph{Cancellation of edges and corners.} The radius $e_j$ is an edge of $\Dd\setminus Y_j$ and $\Dd\setminus Y_{j+2}$, with the sign $+$ in \eqref{cyc}, and of $Y_j$ and $Y_{j+2}$, with the sign $-$. The arc over a wedge $A_i$ belongs to three regions $\Dd\setminus Y_j$, to two regions $Y_j$ and to $\Dd$, and $3-2-1=0$. At the outer end of $e_j$ the regions $Y_j$ and $\Dd\setminus Y_{j+2}$ have the same edges, and so have $Y_{j+2}$ and $\Dd\setminus Y_j$. At the centre $Y_j$ and $\Dd\setminus Y_j$ have the same edges. So all corners come in pairs with opposite signs and equal edges near the corner. This remains true if the edges are changed.
+
+\emph{Continuity in the vacuum.} We show that $C_5$ in the vacuum is continuous in the edges, in $C^3$, near an admissible configuration; all regions are still star-shaped with a common margin. Away from the corners the area in $\eps<z<z_0$ per length of an edge is $1/\eps-1/z_0+O(z_0/l^2)$, uniformly. Let two regions have the same edges near a corner. By (V2) both surfaces are near the same cone at small distances from the corner, uniformly in the edges. So by the comparison (E5) of \cite{C4}, used in both directions, their areas in $\{z>\eps\}$ at a distance of at most $r$ from the corner differ by an amount that tends to zero with $r$, uniformly in $\eps$ and in the edges. By the cancellation $C_5$ with the cut at $z=\eps$ converges uniformly in the edges for $\eps\to0$. For fixed $z_0$ and $r$ the rest depends continuously on the edges, because the surfaces are unique and have uniform bounds.
+
+\emph{Proof of Theorem~\ref{stab}.} By (V5) the edges of all eleven regions are star-shaped, with a margin, and remain so for edges near by. Theorem~\ref{one} applies to each of them, with one slice for each region; no common slice is needed. By Theorem~\ref{one}(b) $C_5$ differs from its value in the vacuum for the same edges by at most $C\delta$, and this value is near $C_5(\PP;\text{vacuum})>0$. For $2k+1$ wedges the count is the same with $k$ and $k+1$ in place of $2$ and $3$, and the vacuum case is \cite[Corollary R]{C4}.\qed
+
+\emph{Proof of Theorem~\ref{small}.} The map $\X\mapsto\lambda\X$, $z\mapsto\lambda z$ is an isometry of $g_0$ and takes $H$ to $H(\lambda\X,\lambda z)$, which is at most $C\lambda^pz^p$, with its derivatives. So on $N_R$ the norm \eqref{norm} is at most $C\lambda^p$ as soon as $\lambda R$ is small against the size of the neighbourhood in \eqref{state}. We fix $R$ as in Theorem~\ref{one} for the eleven regions and apply that theorem. For (a) and (b) it remains to find a slice of $\MM$ that contains the small copy of $\Sg_g$.
+
+Let $\Sg_0$ be a slice through $o$. In the scaled coordinates it is a graph $t=\tau(\vec x,z)$ with $\tau(0)=0$ and a Lipschitz constant $\kappa_0<1$. Let $\kappa_1<1$ be the constant of $\sigma_g$ on the half-ball of radius $R/2$, and $\max(\kappa_0,\kappa_1)<\kappa_2<1$. The function that is $\sigma_g$ on this half-ball and $\tau$ outside the half-ball of a radius $R'$ has the Lipschitz constant $\kappa_2$ on the union of the two sets, if $R'$ is a large multiple of $R$: for $P$ in the small one and $P'$ outside the large one $|\sigma_g(P)-\tau(P')|\le C+\frac{\kappa_1R}2+\kappa_0|P'|\le\kappa_2(|P'|-\frac R2)$. So it extends to all points between with the same constant. For small $\lambda$ the metric is near $g_0$ in a neighbourhood of $o$ that contains the domain of dependence of the changed part of $\Sg_0$. There one acausal hypersurface is replaced by another one with the same edge and the same domain of dependence. So the result is a slice of $\MM$, and it contains the copy of $\Sg_g$.
+
+Now \eqref{main} follows with Theorem~\ref{one}(b), (c), (d), (e), summed over the eleven regions, and \eqref{corr} is the leading term of the sum.\qed
+
+\emph{Proof of Corollary~\ref{comb}.} In the vacuum the cut expression for $Q$ converges for $\eps\to0$, by the argument for $C_5$. The rest is Theorem~\ref{one} for each $X_i$ and the scaling above.\qed
+
+\section{A limit of the method with one Killing field}
+The vacuum case (V5) rests on one Killing field for each region. The condition \eqref{E} says that a certain field serves for the edge of $\Dd\setminus Y$. One may ask whether another choice of the field would allow steeper radii.
+\begin{proposition}\label{limit} Let $2\alpha<\pi$ be the angle of the wedge $Y$, with the times $a,b$ on its two radii.
+
+\emph{(i)} Let $\sin\alpha<\kappa<1$. For every $\eta_0>0$ there are smooth times $a$, $b$ that vanish near both ends, with $|a|,|b|\le\eta_0$ and $|a'|,|b'|\le\kappa$, such that the edge of $\Dd\setminus Y$ is star-shaped for \emph{no} conformal Killing field of $\R^{1,2}$.
+
+\emph{(ii)} Let $\kappa<\sin\alpha$. There is $\eta_0>0$ such that all $a,b$ with $|a|,|b|\le\eta_0$ and $|a'|,|b'|\le\kappa$ satisfy \eqref{E} with $\psi=0$.\end{proposition}
+\begin{proof} At a point of a radius with the slope $h'$ let $\K$ have the components $\K_t,\K_r,\K_\varphi$ in unit directions. The Gram determinant of $\K$ and the tangent $(h',1,0)$ is $(1-h'^2)\K_\varphi^2-(\K_t-h'\K_r)^2$. For $\Dd\setminus Y$ the field has to point into $Y$, which means $\K_\varphi<0$ on the radius $\varphi=\alpha$ and $\K_\varphi>0$ on $\varphi=-\alpha$.
+
+(i) Let $\sin\alpha<\kappa'<\kappa$. If near some $r$ the time of a radius vanishes twice, with the slopes $\kappa'$ and $-\kappa'$, then $\K$ satisfies there at $t=0$, up to a small error,
+\begin{equation}\label{star}|\K_t|+\kappa'|\K_r|\le\sqrt{1-\kappa'^2}\,|\K_\varphi| ,\qquad\K_\varphi\le0\text{ on }\varphi=\alpha,\quad\K_\varphi\ge0\text{ on }\varphi=-\alpha .\end{equation}
+We claim that for every $\K\ne0$ \eqref{star} fails at some $0<r<\frac12$ on one of the radii. Let $\K(\X)=k+(\nu+\Theta)\X+2\ip{c}{\X}\X-\ip\X\X c$ with a constant vector $k$, a number $\nu$, an infinitesimal Lorentz transformation $\Theta$ and a vector $c$, and let $r\to0$. \emph{Let $k\ne0$.} By a mirror we may assume that its component $k_y$ along the direction $\varphi=\frac\pi2$ is $\ge0$. The sign at $\varphi=\alpha$ says $k_x\sin\alpha\ge k_y\cos\alpha$, so $k_x\ge0$, and
+\[|\K_\varphi|=k_x\sin\alpha-k_y\cos\alpha\le\tan\alpha\,(k_x\cos\alpha+k_y\sin\alpha)=\tan\alpha\,|\K_r| .\]
+But \eqref{star} asks for $|\K_\varphi|\ge\frac{\kappa'}{\sqrt{1-\kappa'^2}}|\K_r|$, and this factor is larger than $\tan\alpha$. So $\K_r=\K_\varphi=0$, hence $k_x=k_y=0$ and then $k_t=0$. \emph{Let $k=0$.} At the order $r$ the rotation part of $\Theta$ gives $\K_\varphi$ the same sign on both radii, so it is zero; then \eqref{star} makes $\nu$ zero, and the boost part vanishes on both radii, so it is zero. What remains is $-r^2c$ up to a reflection: $\K_\varphi=-r^2c_\varphi$, $\K_r=r^2c_r$, $\K_t=-r^2c_t$ at $t=0$, and the case $k\ne0$ applies to $-c$. This proves the claim. The failure is an open condition on $\K$, and the fields of norm one form a compact set. So finitely many numbers $r_1,\dots,r_n$ serve for all $\K$ at once. Choose $a=b$ with two zeros of slopes $\kappa'$ and $-\kappa'$ very near to each $r_i$, smooth, small, with slopes at most $\kappa$, and zero near the ends.
+
+(ii) At $h=0$ the condition \eqref{E} with $\gamma=\alpha$ reads $|h'|(1-r^2)<\tan\alpha\sqrt{1-h'^2}\,(1+r^2)$. It holds with a margin, since $\kappa/\sqrt{1-\kappa^2}<\tan\alpha$. So it holds for small $|h|$.\end{proof}
+For five equal wedges $\sin\alpha=\sin72^\circ=0.951\dots$ The proposition is about \emph{all} times with a given bound on the slope, however small the times are. It does not say that a radius with a larger slope is impossible: with one Killing field single radii of any slope below one are allowed in special arrangements, for example if the other four times are zero, as long as the radii are spacelike to each other. It is a limit of the method and says nothing against the inequality.
+
+\section{What is not shown}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{A size that serves all states.} $\lambda_*$ depends on the state and is not explicit. For discs of a fixed size in a black brane or in a state with collapse nothing is shown. The numbers $\delta_0$ and $R_0$ are not explicit either.
+\item \emph{Steeper radii and general regions.} Radii that violate \eqref{E} are not covered, and neither are neighbours with more than $180^\circ$ together. For general regions \eqref{cyc} is open in four bulk dimensions, in the vacuum, too. By Corollary~\ref{comb} progress in the vacuum for star-shaped edges would pass to small regions in all states \eqref{state}.
+\item \emph{Other boundary metrics.} If the boundary metric is not conformally flat near $o$, \eqref{state} fails. We expect the same theorem with an error $O(\lambda^2)$, and have no proof. Sources near $o$ with $p\le1$ are not covered.
+\item \emph{HRT entropies if the conformal metric is not smooth up to the boundary}, in particular for $1<p<2$. There we have the maximin areas, for $p\ge2$ also the surfaces near $o$, and HRT entropies only if (I) is known. The proof in \cite{HHLR} uses that light rays are determined by their direction up to the boundary, and for $p<2$ this can fail. Whether (I) is true there we do not know.
+\item \emph{The behaviour at the edge} is part of the definitions (H) and (M). Surfaces that behave worse are excluded by definition, not by a proof.
+\item \emph{Quantum corrections}, and bulk dimensions other than four.
+\item \emph{Numbers.} No program was used, and none tests the theorems. The only numerical check is the one by hand in Remark (iv).
+\end{itemize}
+
+\section{The search for earlier work}
+On 26 December 2026 we searched by general words, mostly by titles. INSPIRE: $21$ titles with the words holographic, entropy and inequalities; the $28$ works that cite \cite{BMe}; the $30$ newest of those that cite \cite{CD}, and those that cite \cite{GGHH}; titles on entanglement of subsystems, on maximin surfaces and on extremal surfaces in asymptotically AdS spaces; of about a dozen of these we read the abstract. DataCite, which contains Zenodo: the titles since 15 November 2026 with the words holographic and entropy (about $100$ records) and with the words extremal and surfaces ($12$). GitHub: repositories created since the same day that are found with the words holographic entropy, by description, and the titles of the problems and solutions in the collection Physics Commons that are found with the words holographic entropy or extremal surface. Of \cite{HHLR} we read the sections with the theorems that we use. We saw no theorem on the cyclic inequality, or on other inequalities beyond strong subadditivity and monogamy, for small regions in general states. In zbMATH we read the $10$ titles with the words renormalized area, where \cite{MK} was found, of which we read the abstract, and $25$ of the $31$ titles with the words asymptotic Plateau problem; on arXiv the titles in hep-th from 21 to 25 December that contain one of a few words such as entropy or entanglement. \emph{Gaps:} the search was small; extremal surfaces with corners at infinity, perturbations of the metric and Lemma~\ref{linear} were not searched for, and parts of this may well be known; the contents of the repositories were not read. \cite{AM} and \cite{AFS} are known to us by title and from memory, not by a new reading. We are grateful for references.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it or the preprint \cite{C4} on which it rests. The proofs have not been formalized in a proof assistant.
+
+{\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{AFS} L.~Ak\'e, J.~L.~Flores, M.~S\'anchez, Structure of globally hyperbolic spacetimes with timelike boundary, Rev.\ Mat.\ Iberoam.\ 37 (2021) 45--94, arXiv:1808.04412.
+\bibitem{AM} S.~Alexakis, R.~Mazzeo, Renormalized area and properly embedded minimal surfaces in hyperbolic 3-manifolds, Comm.\ Math.\ Phys.\ 297 (2010) 621--651, arXiv:0802.2250.
+\bibitem{BF} N.~Bao, C.~Ferko, Beyond strong subadditivity: holographic entropy inequalities along renormalization group flows, arXiv:2608.25287.
+\bibitem{BMe} N.~Bao, M.~Mezei, On the entropy cone for large regions at late times, arXiv:1811.00019.
+\bibitem{BNOSSW} N.~Bao, S.~Nezami, H.~Ooguri, B.~Stoica, J.~Sully, M.~Walter, The holographic entropy cone, JHEP 09 (2015) 130, arXiv:1505.07839.
+\bibitem{BNTU} J.~Bhattacharya, M.~Nozaki, T.~Takayanagi, T.~Ugajin, Thermodynamical property of entanglement entropy for excited states, Phys.\ Rev.\ Lett.\ 110 (2013) 091602, arXiv:1212.1164.
+\bibitem{BCHM} D.~D.~Blanco, H.~Casini, L.-Y.~Hung, R.~C.~Myers, Relative entropy and holography, JHEP 08 (2013) 060, arXiv:1305.3182.
+\bibitem{Ca} R.~J.~Caginalp, Holographic entropy cone in AdS-Vaidya spacetimes, Phys.\ Rev.\ D 101 (2020) 026010, arXiv:1905.00544.
+\bibitem{C1} A.~Canli, Holographic entropies of regions near a null plane violate a static entropy inequality, preprint, version 1.2 (2026), \url{https://github.com/arhancanli/quantavane-hrt-entropy-cone-violation}.
+\bibitem{C2} A.~Canli, Which static entropy inequalities fail for holographic entropies near a null plane?, preprint, version 1.4 (2026), \url{https://github.com/arhancanli/quantavane-hrt-inequality-map}.
+\bibitem{C4} A.~Canli, The cyclic entropy inequality for five wedges of a disc at different times, preprint, version 4.0 (2026), \url{https://github.com/arhancanli/quantavane-hrt-five-wedges}.
+\bibitem{Ch} T.~Chen, Lean 4 proof of the registered five-region cyclic HRT inequality for rotating (3,0) three-boundary AdS$_3$ wormholes, submission to problem PC-38 of the collection Physics Commons, 24 December 2026, \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/6776}.
+\bibitem{CD} B.~Czech, X.~Dong, Holographic entropy cone with time dependence in two dimensions, JHEP 10 (2019) 177, arXiv:1905.03787.
+\bibitem{EF} N.~Engelhardt, S.~Fischetti, Surface theory: the classical, the quantum, and the holographic, Class.\ Quantum Grav.\ 36 (2019) 205002, arXiv:1904.08423.
+\bibitem{GW} S.~Gao, R.~M.~Wald, Theorems on gravitational time delay and related issues, Class.\ Quantum Grav.\ 17 (2000) 4999, arXiv:gr-qc/0007021.
+\bibitem{GGHH} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Testing holographic entropy inequalities in 2+1 dimensions, JHEP 01 (2025) 065, arXiv:2407.07165.
+\bibitem{GGHH2} B.~Grado-White, G.~Grimaldi, M.~Headrick, V.~E.~Hubeny, Minimax surfaces and the holographic entropy cone, JHEP 05 (2025) 104, arXiv:2502.09894.
+\bibitem{G} G.~Grimaldi, Constraining large $N$ CFTs from holographic entanglement, arXiv:2611.41674.
+\bibitem{GH} G.~Grimaldi, M.~Headrick, Holographic entropy inequalities \& typical states, arXiv:2610.33905.
+\bibitem{HHLR} M.~Headrick, V.~E.~Hubeny, A.~Lawrence, M.~Rangamani, Causality \& holographic entanglement entropy, JHEP 12 (2014) 162, arXiv:1408.6300.
+\bibitem{HHu} M.~Headrick, V.~E.~Hubeny, Covariant bit threads, JHEP 07 (2023) 180, arXiv:2208.10507.
+\bibitem{HRT} V.~E.~Hubeny, M.~Rangamani, T.~Takayanagi, A covariant holographic entanglement entropy proposal, JHEP 07 (2007) 062, arXiv:0705.0016.
+\bibitem{KP} S.~Kundu, J.~F.~Pedraza, Spread of entanglement for small subsystems in holographic CFTs, Phys.\ Rev.\ D 95 (2017) 086008, arXiv:1602.05934.
+\bibitem{MWW} D.~Marolf, A.~C.~Wall, Z.~Wang, Restricted maximin surfaces and HRT in generic black hole spacetimes, JHEP 05 (2019) 127, arXiv:1901.03879.
+\bibitem{MK} J.~Marx-Kuo, An inverse problem for renormalized area: determining the bulk metric with minimal surfaces, New Zealand J.\ Math.\ 56 (2025) 69--124, arXiv:2401.07394.
+\bibitem{MS} A.~Mishra, A.~Senthilkumar, Covariant holographic entropy inequalities for vacuum rotating wormholes in 2+1 dimensions, draft and notes in the public repository \url{https://github.com/anshM123/MAJOR} (15 November to 2 December 2026).
+\bibitem{RW} M.~Rota, S.~J.~Weinberg, New constraints for holographic entropy from maximin: a no-go theorem, Phys.\ Rev.\ D 97 (2018) 086013, arXiv:1712.10004.
+\bibitem{RT} S.~Ryu, T.~Takayanagi, Holographic derivation of entanglement entropy from AdS/CFT, Phys.\ Rev.\ Lett.\ 96 (2006) 181602, arXiv:hep-th/0603001.
+\bibitem{W} A.~C.~Wall, Maximin surfaces, and the strong subadditivity of the covariant holographic entanglement entropy, Class.\ Quantum Grav.\ 31 (2014) 225007, arXiv:1211.3494.
+\bibitem{WKPV} G.~Wong, I.~Klich, L.~A.~Pando Zayas, D.~Vaman, Entanglement temperature and entanglement entropy of excited states, JHEP 12 (2013) 020, arXiv:1305.3291.
+\end{thebibliography}}
+\end{document}
